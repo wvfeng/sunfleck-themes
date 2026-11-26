@@ -1,0 +1,7 @@
+<Theme Base="Fluent2" Dark="true" Compact="true">
+  <Resource Key="primary" Value="#d4a373"/>
+  <Resource Key="dock.title.background" Value="#352d24"/>
+  <Resource Key="dock.tab.active" Value="#604b33"/>
+  <Resource Key="dock.title_height" Value="30"/>
+  <Resource Key="dock.radius" Value="6"/>
+</Theme>

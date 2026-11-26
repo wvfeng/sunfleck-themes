@@ -1,0 +1,4 @@
+<!-- Register a callback named AccentTabs before loading this resource. -->
+<Theme Base="Fluent2" Dark="true" Skin="AccentTabs">
+  <Resource Key="dock.radius" Value="4"/>
+</Theme>
