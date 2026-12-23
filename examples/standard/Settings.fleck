@@ -6,7 +6,7 @@
     <StackPanel Spacing="10">
       <TextBlock Style="{StaticResource SfHeading}" Text="项目设置"/>
       <TextBlock Style="{StaticResource SfCaption}" Text="消息通知"/>
-      <ToggleButton Id="toggle" Style="{StaticResource SfSwitch}" Text="接收项目更新通知" Value="1"/>
+      <ToggleButton Id="toggle" Style="{StaticResource SfSwitch}" Text="接收项目更新通知" Value="true"/>
       <Border Style="{StaticResource SfSeparator}"/>
       <ContentControl Id="notice" Style="{StaticResource SfNotice}" Content="设置已更新，可以保存。"/>
       <ItemsControl Id="items" Style="{StaticResource SfItemsFrame}">

@@ -10,4 +10,4 @@
 
 应用读取 UTF-8 内容后调用 C 的 `ui_app_load_theme`、C++ 的 `sunfleck::loadTheme` 或 C# 的 `App.LoadTheme`。回调注册与主题加载必须在 UI 线程进行。
 
-资源表、模板角色、回退规则和编译方法统一见 [主题与 Dock 皮肤](../../docs/guides/themes.md)。
+资源表、模板角色、回退规则和编译方法统一见 [主题与 Dock 皮肤](https://github.com/wvfeng/sunfleck-docs/blob/v1.2.0/guides/themes.md)。
