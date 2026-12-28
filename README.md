@@ -1,6 +1,6 @@
-# Sunfleck Themes 1.3.1
+# Sunfleck Themes 1.3.2
 
-示例使用 [Core SDK 1.3.1](https://github.com/wvfeng/sunfleck-core/releases/tag/v1.3.1) 中的 `fleckc` 和配套运行库。
+示例使用 [Core SDK 1.3.2](https://github.com/wvfeng/sunfleck-core/releases/tag/v1.3.2) 中的 `fleckc` 和配套运行库。
 
 [标准样式设置页](examples/standard/README.md)演示如何用内置 Style 和 ControlTemplate 组合普通控件，支持浅色与深色资源字典。
 
